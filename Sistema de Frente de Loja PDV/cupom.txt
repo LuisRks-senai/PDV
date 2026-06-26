@@ -1,0 +1,133 @@
+=========== CUPOM DE VENDA ===========
+Chocolate x6 = R$ 24.0
+Agua x6 = R$ 15.0
+Refrigerante x2 = R$ 15.0
+--------------------------------------
+Subtotal: R$ 54.0
+Desconto: R$ 2.7
+TOTAL: R$ 51.3
+Pago: R$ 100.0
+Troco: R$ 48.7
+======================================
+
+=========== CUPOM DE VENDA ===========
+Chocolate x3 = R$ 12.0
+Agua x30 = R$ 75.0
+--------------------------------------
+Subtotal: R$ 87.0
+Desconto: R$ 0.87
+TOTAL: R$ 86.13
+Pago: R$ 100.0
+Troco: R$ 13.870000000000005
+======================================
+
+=========== CUPOM DE VENDA ===========
+Agua x45 = R$ 112.5
+--------------------------------------
+Subtotal: R$ 112.5
+Desconto: R$ 0.0
+TOTAL: R$ 112.5
+Pago: R$ 120.0
+Troco: R$ 7.5
+======================================
+
+=========== CUPOM DE VENDA ===========
+--------------------------------------
+Subtotal: R$ 0.0
+Desconto: R$ 0.0
+TOTAL: R$ 0.0
+Pago: R$ 120.0
+Troco: R$ 120.0
+======================================
+
+=========== CUPOM DE VENDA ===========
+--------------------------------------
+Subtotal: R$ 0.0
+Desconto: R$ 0.0
+TOTAL: R$ 0.0
+Pago: R$ 120.0
+Troco: R$ 120.0
+======================================
+
+=========== CUPOM DE VENDA ===========
+--------------------------------------
+Subtotal: R$ 0.0
+Desconto: R$ 0.0
+TOTAL: R$ 0.0
+Pago: R$ 0.0
+Troco: R$ 0.0
+======================================
+
+=========== CUPOM DE VENDA ===========
+Chocolate x6 = R$ 24.0
+Chocolate x6 = R$ 24.0
+Chocolate x6 = R$ 24.0
+Chocolate x6 = R$ 24.0
+Chocolate x6 = R$ 24.0
+Chocolate x6 = R$ 24.0
+Chocolate x6 = R$ 24.0
+Chocolate x6 = R$ 24.0
+Chocolate x6 = R$ 24.0
+Chocolate x6 = R$ 24.0
+--------------------------------------
+Subtotal: R$ 240.0
+Desconto: R$ 0.0
+TOTAL: R$ 240.0
+Pago: R$ 0.0
+Troco: R$ -240.0
+======================================
+
+=========== CUPOM DE VENDA ===========
+--------------------------------------
+Subtotal: R$ 0.0
+Desconto: R$ 0.0
+TOTAL: R$ 0.0
+Pago: R$ 5000.0
+Troco: R$ 5000.0
+======================================
+
+=========== CUPOM DE VENDA ===========
+--------------------------------------
+Subtotal: R$ 0.0
+Desconto: R$ 0.0
+TOTAL: R$ 0.0
+Pago: R$ 0.0
+Troco: R$ 0.0
+======================================
+
+=========== CUPOM DE VENDA ===========
+Agua x1 = R$ 2.5
+Agua x1 = R$ 2.5
+Agua x1 = R$ 2.5
+Chocolate x1 = R$ 4.0
+--------------------------------------
+Subtotal: R$ 11.5
+Desconto: R$ 0.0
+TOTAL: R$ 11.5
+Pago: R$ 12.0
+Troco: R$ 0.5
+======================================
+
+=========== CUPOM DE VENDA ===========
+Chocolate x23 = R$ 92.0
+Refrigerante x2 = R$ 15.0
+--------------------------------------
+Subtotal: R$ 107.0
+Desconto: R$ 0.0
+TOTAL: R$ 107.0
+Pago: R$ 150.0
+Troco: R$ 43.0
+======================================
+
+DATA: 26/06/2026 13:28
+=========== CUPOM DE VENDA ===========
+Chocolate x1 = R$ 4.0
+Agua x1 = R$ 2.5
+--------------------------------------
+Subtotal: R$ 6.5
+Desconto: R$ 0.0
+TOTAL: R$ 6.5
+Pago: R$ 6.5
+Troco: R$ 0.0
+======================================
+
